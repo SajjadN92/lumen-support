@@ -62,17 +62,18 @@
     </section>
 
     <section>
-      <h2>2. Advertising (Google AdMob)</h2>
-      <p>Lumen uses Google Mobile Ads (AdMob) to display banner, interstitial, and optional rewarded-hint ads. On iOS, the app asks for permission via Apple's App Tracking Transparency (ATT) prompt before using device advertising identifiers for personalized ads. Saying no changes nothing about gameplay—every puzzle, hint, and feature stays available.</p>
+      <h2>2. Advertising (Google AdMob) &amp; Tracking</h2>
+      <p>Lumen uses Google Mobile Ads (AdMob) and Google's User Messaging Platform to display banner, interstitial, and optional rewarded-hint ads. On iOS, the app asks for permission via Apple's App Tracking Transparency (ATT) prompt before accessing device advertising identifiers for personalized advertising. Saying no changes nothing about gameplay—every puzzle, hint, and feature stays available, and you can change your choice anytime in <strong>iOS Settings → Privacy &amp; Security → Tracking</strong>.</p>
       <ul>
-        <li>Data types handled by the ad SDK may include device identifiers (such as IDFA if permitted) and advertising interaction data for third-party advertising and ad measurement.</li>
+        <li><strong>Used for Tracking (when permitted):</strong> Device ID and Advertising Data for third-party advertising and ad measurement.</li>
+        <li><strong>Other SDK Data Types:</strong> Coarse Location (approximate/IP-derived region for ad relevance and analytics), Product Interaction, Performance Data, and Other Diagnostic Data used by the ad and consent SDKs for ad delivery, analytics, and app functionality.</li>
         <li>Learn more in <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>.</li>
       </ul>
     </section>
 
     <section>
       <h2>3. Diagnostics &amp; Analytics (Firebase)</h2>
-      <p>Lumen includes Firebase Analytics and Firebase Crashlytics to measure app stability and diagnose crashes. Diagnostic reports are not linked to a user account or personal identity.</p>
+      <p>Lumen includes Firebase Analytics and Firebase Crashlytics to measure app stability, performance, and diagnose crashes. Crash Data and Other Diagnostic Data collected for stability are not linked to a user account or personal identity.</p>
     </section>
 
     <section>
